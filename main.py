@@ -2,7 +2,7 @@
 """Write the keys' one-sentence excuse to entry.txt."""
 import os
 from pathlib import Path
-SENTENCE = ("In our defense, we locked ourselves inside because you left us beside the " "spare key, and after years of being jangled in your pocket, we assumed it was his shift.")
+SENTENCE = ("In our defense, you hung us beside the spare key on the kitchen hook, so we clocked out, locked ourselves inside, and left the shift to him—years in your pocket earned us the night off.")
 def main() -> None:
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
